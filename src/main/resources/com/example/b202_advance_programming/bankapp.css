@@ -1,0 +1,180 @@
+/* Basic CSS Theme for Bank Management System (JavaFX GUI) */
+
+.root-pane {
+    -fx-background-color: #f3f5f8;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.header-bar {
+    -fx-background-color: #1d3557;
+    -fx-padding: 14 20 14 20;
+    -fx-alignment: center-left;
+}
+
+.header-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+}
+
+.header-subtitle {
+    -fx-text-fill: #cfe0f5;
+    -fx-font-size: 12px;
+}
+
+.sidebar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dce2ea;
+    -fx-border-width: 0 1 0 0;
+    -fx-padding: 14;
+    -fx-spacing: 8;
+    -fx-pref-width: 210;
+}
+
+.sidebar-label {
+    -fx-text-fill: #5c6b7a;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 4 4;
+}
+
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #243447;
+    -fx-alignment: center-left;
+    -fx-padding: 10 12 10 12;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-font-size: 13px;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #eef3f9;
+}
+
+.nav-btn-active {
+    -fx-background-color: #1d3557;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.nav-btn-active:hover {
+    -fx-background-color: #274773;
+}
+
+.exit-btn {
+    -fx-background-color: #fce8e8;
+    -fx-text-fill: #b42318;
+    -fx-font-weight: bold;
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.exit-btn:hover {
+    -fx-background-color: #f8d2d2;
+}
+
+.content-scroll {
+    -fx-background-color: transparent;
+    -fx-background: #f3f5f8;
+    -fx-border-color: transparent;
+}
+
+.content-area {
+    -fx-padding: 20;
+}
+
+.card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dce2ea;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 20;
+    -fx-spacing: 12;
+}
+
+.card-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1d3557;
+}
+
+.card-desc {
+    -fx-text-fill: #5c6b7a;
+    -fx-font-size: 12px;
+}
+
+.field-label {
+    -fx-text-fill: #243447;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.text-field, .password-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8 10 8 10;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #2b6cb0;
+}
+
+.primary-btn {
+    -fx-background-color: #2b6cb0;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 9 18 9 18;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #1e4e8c;
+}
+
+.info-box {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #dce2ea;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 12;
+    -fx-spacing: 6;
+}
+
+.balance-value {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b6535;
+}
+
+.list-view {
+    -fx-border-color: #dce2ea;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.status-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dce2ea;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 10 20 10 20;
+}
+
+.status-neutral {
+    -fx-text-fill: #475569;
+}
+
+.status-success {
+    -fx-text-fill: #166534;
+    -fx-font-weight: bold;
+}
+
+.status-error {
+    -fx-text-fill: #b42318;
+    -fx-font-weight: bold;
+}
